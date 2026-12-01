@@ -6734,10 +6734,10 @@ ember-router-generator@^2.0.0:
     "@babel/traverse" "^7.4.5"
     recast "^0.18.1"
 
-ember-source@7.3.0:
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.3.0.tgz#70dd5ba2a0707b870bd0654b96d0ac63e2dc9ec5"
-  integrity sha512-N6KJ02uztRAzMWo5ZjSNW7qDRVRaw5+rBMUtcwYaGOExQmIp1X82243Mk8RC3RfZuugqjnRZ5u2QQeSHXMJSrg==
+ember-source@7.4.2:
+  version "7.4.2"
+  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.4.2.tgz#6d1697a6ebd28069aa2e5df66b173ec943a784cf"
+  integrity sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==
   dependencies:
     "@babel/core" "^7.24.4"
     "@embroider/addon-shim" "^1.10.2"
