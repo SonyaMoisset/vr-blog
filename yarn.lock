@@ -6734,10 +6734,10 @@ ember-router-generator@^2.0.0:
     "@babel/traverse" "^7.4.5"
     recast "^0.18.1"
 
-ember-source@7.3.0:
-  version "7.3.0"
-  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.3.0.tgz#70dd5ba2a0707b870bd0654b96d0ac63e2dc9ec5"
-  integrity sha512-N6KJ02uztRAzMWo5ZjSNW7qDRVRaw5+rBMUtcwYaGOExQmIp1X82243Mk8RC3RfZuugqjnRZ5u2QQeSHXMJSrg==
+ember-source@7.5.0:
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/ember-source/-/ember-source-7.5.0.tgz#8aec24b0202b9a41b0100d2ff289ffdaeb386724"
+  integrity sha512-Fbyk2KhEk53tRnV/sIvwhdyOQv7PhZVjO6HUqB8sd2y9TrD4oI6OG5V1ZDCBYECnJWmIxAATVUah1XfTg2HeUg==
   dependencies:
     "@babel/core" "^7.24.4"
     "@embroider/addon-shim" "^1.10.2"
@@ -6755,7 +6755,7 @@ ember-source@7.3.0:
     route-recognizer "^0.3.4"
     semver "^7.5.2"
     silent-error "^1.1.1"
-    simple-html-tokenizer "^0.5.11"
+    simple-html-tokenizer "^1.0.0"
 
 "ember-style-modifier@^0.8.0 || ^1.0.0 || ^2.0.0 || ^3.0.0 || ^4.0.0":
   version "4.3.1"
@@ -11502,6 +11502,11 @@ simple-html-tokenizer@^0.5.11:
   version "0.5.11"
   resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-0.5.11.tgz#4c5186083c164ba22a7b477b7687ac056ad6b1d9"
   integrity sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==
+
+simple-html-tokenizer@^1.0.0:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/simple-html-tokenizer/-/simple-html-tokenizer-1.0.1.tgz#306c39b8ae674392153f83023e590d390299711a"
+  integrity sha512-cqZBK+fihTxHqnmJqNwu8yA/0ZHywi98QpfPgNJco/1TGpTdjWHUGLgGofKO9rYIdUjbrSH7pGxpmX5N4PjMbw==
 
 simple-is@~0.2.0:
   version "0.2.0"
